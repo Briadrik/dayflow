@@ -577,6 +577,7 @@
   .footer {
     font-size: 9px;
   }
+}
   .calendar-date-controls {
   display: flex;
   align-items: center;
@@ -698,4 +699,143 @@
     opacity: 1;
   }
 }
+
+.nav-item {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
 }
+
+.all-tasks-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.all-tasks-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.all-tasks-heading h2 {
+  font-size: 23px;
+  margin: 0 0 7px;
+}
+
+.all-tasks-heading p {
+  color: #999cad;
+  font-size: 13px;
+  margin: 0;
+}
+
+.task-summary {
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  color: #777b8f;
+}
+
+.task-summary span {
+  padding: 9px 12px;
+  background: white;
+  border: 1px solid #ececf2;
+  border-radius: 8px;
+}
+
+.task-filters {
+  display: flex;
+  gap: 12px;
+}
+
+.task-filters input,
+.task-filters select {
+  background: white;
+  border: 1px solid #e9e8f2;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 12px;
+  outline-color: #635bdb;
+}
+
+.task-filters input {
+  flex: 1;
+  min-width: 0;
+}
+
+.all-tasks-card {
+  background: white;
+  border: 1px solid #ececf2;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.all-tasks-card h3 {
+  font-size: 14px;
+  margin: 0 0 15px;
+}
+
+.all-task-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 3px;
+  border-top: 1px solid #f0f0f4;
+}
+
+.all-task-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.scheduled-date {
+  color: #999cad;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.no-tasks {
+  color: #999cad;
+  font-size: 12px;
+  padding: 15px 0;
+}
+
+.completed-card {
+  opacity: .9;
+}
+
+.all-task-row.completed .task-title {
+  text-decoration: line-through;
+  color: #a4a5b2;
+}
+
+@media (max-width: 650px) {
+  .all-tasks-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-filters {
+    flex-direction: column;
+  }
+
+  .all-task-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .all-task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .task-summary {
+    flex-wrap: wrap;
+  }
+}
+
